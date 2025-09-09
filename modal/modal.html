@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./assets/index.css">
+</head>
+
+<body>
+    <!-- 
+        Task: 
+        Create a modal same as the bootstrap modal
+        -> The modal should have a header, body, and footer
+        -> The modal should have a close button on the top right corner
+        -> The modal should have a backdrop
+        -> The modal should be closed when the backdrop is clicked
+        -> The modal should be closed when the close button is clicked
+        -> There should be multiple modals on the page and all should work independently using the same code
+        -> The modal should be opened using a button
+        -> The modal should be closed using a close button added inside the footer of the modal
+        -> If the content overflows, the modal body should have a scrollbar
+
+        Note: You need to include the jQuery
+        Also, this exercise will require everything that you have learned in the CSS and JS learning
+    -->
+    <div class="modal-overlay"></div>
+    <!-- modal one -->
+    <main>
+        <button type="button" data-id="modal-one" button-for="open" opener>Modal One</button>
+        <section id="modal-one" class="modal">
+            <div>
+                <!-- added close button outside header to avoid using extra media queries -->
+                <article class="close-button">
+                    <button class="sticyX" type="button" data-id="modal-one" button-for="close">X</button>
+                </article>
+                <article class="header">
+                    <h1>Modal One</h1>
+                </article>
+                <article class="body">
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas maiores facilis veritatis,
+                        consectetur
+                        aliquid omnis et voluptate architecto nobis alias. At earum repellendus eaque quo dolore, ab
+                        deleniti
+                        exercitationem? Distinctio?
+                    </p>
+                </article>
+                <article class="footer">
+                    <button type="button" data-id="modal-one" button-for="close">Close</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- modal two -->
+        <button type="button" data-id="modal-two" button-for="open" opener>Modal Two</button>
+
+        <section id="modal-two" class="modal">
+            <div>
+                <article class="close-button">
+                    <button class="sticyX" type="button" data-id="modal-two" button-for="close">X</button>
+                </article>
+                <article class="header">
+                    <h1>Modal 2</h1>
+                </article>
+                <article class="body">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas maiores facilis veritatis,
+                    consectetur
+                    aliquid omnis et voluptate architecto nobis alias. At earum repellendus eaque quo dolore, ab
+                    deleniti
+                    exercitationem? Distinctio?
+                </article>
+                <article class="footer">
+                    <button type="button" data-id="modal-two" button-for="close">Close</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- modal three -->
+        <button type="button" data-id="modal-three" button-for="open" opener>Modal Three</button>
+
+        <section id="modal-three" class="modal">
+            <div>
+                <article class="close-button">
+                    <button class="sticyX" type="button" data-id="modal-three" button-for="close">X</button>
+                </article>
+                <article class="header">
+                    <h1>Modal Three</h1>
+                </article>
+                <article class="body">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas maiores facilis veritatis,
+                    consectetur
+                    aliquid omnis et voluptate architecto nobis alias. At earum repellendus eaque quo dolore, ab
+                    deleniti
+                    exercitationem? Distinctio?
+                </article>
+                <article class="footer">
+                    <button type="button" data-id="modal-three" button-for="close">Close</button>
+                </article>
+            </div>
+        </section>
+    </main>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="./assets/script.js"></script>
+</body>
+
+</html>
